@@ -1,0 +1,31 @@
+
+ 
+<header class="header">
+    
+    <a class="logo" href="/">
+      <img src="Logo.png" alt="Logo" class="Logo"/>
+    </a>
+  
+   
+    <nav class="menu">
+      <ul>
+      
+        <li><a href="/category/batiment">Batiment</a></li>
+        <li><a href="/category/services">Services</a></li>
+        <li><a href="/category/fabrication">Fabrication</a></li>
+        <li><a href="/category/alimentation">Alimentation</a></li>
+      </ul>
+    </nav>
+  
+   
+    <div class="search">
+      <input 
+        type="text" 
+        placeholder="Rechercher un artisan..." 
+        [(ngModel)]="searchQuery" 
+        (input)="onSearch()" 
+      />
+      <button (click)="onSearch()">Search</button>
+    </div>
+  </header>
+  

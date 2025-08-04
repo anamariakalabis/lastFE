@@ -1,0 +1,21 @@
+
+.ArtisanList{
+  padding: 20px;
+}
+.artisan-list {
+  display: flex;
+  justify-content: space-around;
+   
+  }
+  
+  .artisan-card {
+    border: 1px solid #cd2c2e;
+    padding: 15px;
+    width: 200px;
+    text-align: center;
+  }
+  
+  .rating {
+    color:  #cbc20f;
+  }
+  
